@@ -1,0 +1,16 @@
+{
+  "activeBook": "1776233031364-24176.epub",
+  "books": {
+    "1776140674621-2.epub": {
+      "textAnchor": "This book started out as an app. I knew there had to be an optimal way to spend ",
+      "timestamp": 1776227767660
+    },
+    "1776233031364-24176.epub": {
+      "textAnchor": {
+        "text": "护士D：昨天发生患者互殴……应该要进收容所了。",
+        "charOffset": 16552
+      },
+      "timestamp": 1776235668807
+    }
+  }
+}

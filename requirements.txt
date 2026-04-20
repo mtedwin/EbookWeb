@@ -1,0 +1,3 @@
+# Node.js dependencies for EPUB upload server (for reference)
+express
+multer

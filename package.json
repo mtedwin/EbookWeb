@@ -1,0 +1,13 @@
+{
+  "name": "ebook-web-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js server for EPUB upload and ebook reader UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "multer": "^1.4.4"
+  }
+}
